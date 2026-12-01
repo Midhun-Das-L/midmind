@@ -1,5 +1,10 @@
 # MidMind
 
+[![tests](https://github.com/Midhun-Das-L/midmind/actions/workflows/tests.yml/badge.svg)](https://github.com/Midhun-Das-L/midmind/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/python-3.8%E2%80%933.13-3776AB?logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
+
 **Turn a folder of documents into a grounded, cited LLM prompt — in one line, with zero dependencies.**
 
 MidMind does the "R" in RAG for you: it loads your files, splits them into overlapping chunks,
@@ -122,3 +127,12 @@ pytest
 ## License
 
 MIT
+
+## Example
+
+`examples/quickstart.py` runs the whole flow on `data/sample.txt`:
+
+```bash
+pip install -e .
+python examples/quickstart.py
+```
