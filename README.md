@@ -1,7 +1,7 @@
 # MidMind
 
 [![tests](https://github.com/Midhun-Das-L/midmind/actions/workflows/tests.yml/badge.svg)](https://github.com/Midhun-Das-L/midmind/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.8%E2%80%933.13-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/python-3.8%2B-3776AB?logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
